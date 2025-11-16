@@ -1,0 +1,62 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                         🎮 QUICK START GUIDE 🎮                              ║
+║                      Galactic Defense - Shooting Game                        ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+🚀 START THE GAME IN 3 STEPS:
+================================================================================
+
+STEP 1: Start the PHP Server
+-----------------------------
+cd /vercel/sandbox
+php -S localhost:8000
+
+STEP 2: Open Your Browser
+--------------------------
+Navigate to: http://localhost:8000/game.php
+
+STEP 3: Play!
+-------------
+Click "START GAME" and use these controls:
+- WASD or Arrow Keys: Move your spaceship
+- SPACE: Shoot lasers
+- Survive waves and defeat bosses!
+
+================================================================================
+
+🎯 GAME OBJECTIVE:
+- Destroy alien invaders
+- Survive increasing waves
+- Defeat boss enemies
+- Achieve the highest score
+
+🏆 SCORING:
+- Basic Enemy: 10 points
+- Fast Enemy: 15 points
+- Boss Enemy: 100 points
+
+💡 TIPS:
+- Keep moving to avoid enemy fire
+- Focus on fast enemies (yellow) for more points
+- Boss appears after every 10 enemies
+- Health regenerates after defeating a boss
+
+================================================================================
+
+📁 FILES CREATED:
+- game.php          → Main game page
+- game.js           → Game engine
+- api.php           → Score API
+- scores.json       → High scores
+- README_GAME.md    → Full documentation
+- GAME_SUMMARY.txt  → Project summary
+- QUICK_START.txt   → This file
+
+================================================================================
+
+✅ GAME IS READY TO PLAY!
+
+For detailed documentation, see: README_GAME.md
+For project summary, see: GAME_SUMMARY.txt
+
+Have fun defending Earth! 🌍🚀👾
